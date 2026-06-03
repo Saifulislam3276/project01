@@ -1,0 +1,183 @@
+@media (max-width: 768px){
+   nav{
+    padding: 10px;
+   }
+
+    nav .menu{
+        display: none;
+    }
+
+   nav .btns{
+    display: none;
+   }
+
+   nav .mobile-menu{
+    display: block;
+    font-size:35px ;
+    cursor:pointer ;
+   }
+
+   
+  #hero .content{
+    width:100% ;
+  }
+
+  #hero .hero-image{
+    width: 100%;
+  }
+
+  #hero .content h2{
+    font-size: 44px;
+  }
+ #hero{
+    padding:20px ;
+ }
+
+  #hero .hero-image{
+    text-align: center;
+  }
+
+  #hero .dots{
+   display: none;
+  }
+
+  /* ======== card ===========*/
+
+  #cards .card{
+    width: 100%;
+    margin: 15px 0px;
+  }
+
+  
+ #cards .header h4{
+
+    font-size: 25px;
+ } 
+
+
+
+
+  /*===============card=======*/
+
+/*============ counting======*/
+ #counting .heading{
+	width: 100%;
+  margin-bottom: 20px;
+	
+ }
+
+ #counting .count{
+	width: 100%;
+ }
+
+ #counting .count-item img{
+ width: 30px;
+ }
+
+ #counting{
+  padding: 30px;
+  margin-top: 5px;
+ }
+
+
+#counting .heading h4{
+  font-size: 25px;
+}
+
+/*==============counting end=====*/
+/*==============lern start=======*/
+#lern .img{
+	width: 100%;
+  align-items: center;
+  padding-left: 40px;
+}
+
+#lern .write{
+	align-items: center;
+	margin-top: 10px;
+	width: 100%;
+  padding: 20px;
+}
+
+#lern .write h3{
+	font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 122%; 
+}
+
+#lern .write p{
+  font-size: 10px;  
+}
+
+
+#lern .write a{
+	margin-top: 10px;
+  font-size: 10px;
+	padding: 10px 25px;
+}
+/*==============lern end=========*/
+
+/*==============design===========*/
+#design .img{
+  width: 100%;
+  align-items: center;
+  padding-left: 40px;
+}
+
+#design .item-p{
+  align-items: center;
+	margin-top: 10px;
+	width: 100%;
+  padding: 20px;
+}
+
+#design .item-p h3{
+  font-size: 20px;
+}
+
+#design .item-p p{
+  font-size: 10px;
+}
+/*===============design============*/
+/*============== rock=============*/
+ #rock .img{
+	width: 100%;
+  align-items: center;
+  padding-left: 20px;
+}
+
+#rock .rock-p{
+	width: 100%;
+}
+/*=================rock===========*/
+/*================= menu==========*/
+  #last .menu{
+	
+    font-size: 30px;
+ }
+/*==================menu==========*/
+#end .leg{
+  margin-top: 20px;
+  gap: 20px;
+ 
+}
+ #end .head{
+	width: 100%;
+ }
+#end .company{
+  width: 100%;
+  padding-left: 10px;
+}
+
+
+#end .support{
+  width: 100%;
+  padding-left: 10px;
+}
+
+#end .stay{
+  width: 100%;
+  padding-left: 10px;
+}
+}
